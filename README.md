@@ -4,6 +4,8 @@ Stay in the call. Leave with the next step.
 
 Snowball attaches to a call window. Ask how long a design will take and you can change the scope together with a slider. Promise an outline and Snowball opens it for review after the call.
 
+Powered by OpenUI.
+
 ## Try a call without recording
 
 Run the app, leave both inputs off and choose Discovery. Open the agenda controls and type “I’ll send you an outline proposal tomorrow.” End the meeting. Open the outline, or choose Why to find the sentence behind it.
