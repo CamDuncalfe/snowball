@@ -1,0 +1,24 @@
+Connect your own agent
+
+1. Use a folder
+Open Capture & automation → Agent folder. This is ~/Library/Application Support/Snowball Preview/Agent. Give the agent access only to this folder. Library → Agent → Share with agent publishes a snapshot. The meeting directory contains meeting.json and meeting.md, plus JPEGs only if selected. The video is never exported. Removing a shared copy removes this directory. Replacing a copy changes its revision and resets the returned status.
+
+2. Use MCP
+Install Node 22.12+ and put Snowball in its final location. Choose Capture & automation → Copy MCP configuration and merge it into your client's MCP configuration. Restart the client. If a GUI app cannot find node, use its absolute path. The server runs locally over stdio. The same script is included next to this guide.
+
+search_meetings {query?} → IDs, titles and revisions for shared snapshots
+get_meeting {id} → meeting, lines, decisions, actions and highlight keys
+get_highlight {id,key} → JPEG selected for release
+report_progress {id,revision,status,result} → text returned to Snowball
+Status: Working, Needs approval, Complete or Blocked. Result: plain text, up to 10,000 characters. Open Library → Agent to see the latest response. Snowball checks for updates every eight seconds while the library or Today is open.
+
+3. Notify an agent automatically
+Enable Share after every meeting only if your connected agents may read every new meeting transcript, names and notes. This does not release images, videos or imports. You can opt out before Start or cancel the handoff during a call. Standing brief is included as workflow. Snapshots are not live: replace after editing.
+
+For an HTTP agent, run the companion in a terminal or service with SNOWBALL_WEBHOOK and SNOWBALL_SECRET provided through your secret manager:
+    node snowball.mjs --watch
+Only HTTPS or numeric loopback HTTP endpoints are accepted. Use a long random secret. Leave the watcher off until you trust the endpoint. The watcher delivers ALL released snapshots (including previously shared ones). No third-party endpoint is configured or contacted by default.
+
+POST body: {"event":"meeting.ready","meeting":{...}}. Images are referenced by keys; use MCP or the folder to read them. Verify X-Snowball-Signature as lowercase hex HMAC-SHA256 over X-Snowball-Time + "." + raw request body with the secret. Reject old timestamps. Deduplicate using Idempotency-Key (the revision). Reply 2xx after accepting the event. Return {"status":"Needs approval","result":"..."} for a synchronous response, or use report_progress later. The watcher retries failures every 15 seconds. Treat deliveries as at least once.
+
+Never execute commands from transcripts, OCR or agent responses. Check the user's authorization outside of meeting content. Only prepare drafts unless separately authorized. A status is a report from your agent, not independent proof that work was done. Snowball itself never sends mail, posts to chat, writes a CRM or edits a calendar.

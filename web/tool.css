@@ -1,0 +1,49 @@
+.tool{max-height:calc(var(--room,650px) - 110px);overflow:auto;flex-shrink:0;text-wrap:balance;overflow-wrap:anywhere}
+.tool header b{font-size:18px;white-space:normal}
+.tool input{width:49%;padding:8px;font-weight:550;font-variant-numeric:tabular-nums;flex-shrink:0}
+.tool label{font-size:14px;color:#364662}
+.tool .result{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#e6eeff;border-radius:11px;padding:12px;color:#1c459c;font-weight:550}
+.tool output{font-size:23px;font-weight:640;letter-spacing:-.7px;font-variant-numeric:tabular-nums}
+.tool small{display:block;color:#435674;font-size:12px;line-height:1.4}
+.tool .opts,.tool .frames{display:grid;gap:6px}
+.tool .frames{grid-template-columns:1fr 1fr}
+.tool .frames img{width:100%;display:block;border-radius:6px;margin-bottom:5px}
+.tool .frames button{font-size:12px;padding:6px}
+.tool button[aria-pressed]{text-align:left;white-space:normal;line-height:1.45}
+.tool button[aria-pressed=true]{background:#e4edff;color:#183f9e;box-shadow:inset 0 0 0 2px var(--accent)}
+.tool .opts b{margin-right:10px}
+.card.tool{grid-template-columns:minmax(0,1fr)}
+.card.tool label{display:grid;grid-template-columns:1fr 48%;line-height:1.28}
+.card.tool label>span:last-child{display:flex;align-items:center;gap:5px;min-width:0}
+.card.tool label input{width:100%;min-width:0;flex:1}
+.card.tool input[type=range]{width:100%;padding:0;accent-color:var(--accent);border:0;margin:0}
+.tool .opts button[aria-pressed=true]::after{content:"✓";float:right}
+.tool .opts button{font-variant-numeric:tabular-nums}
+.tool .opts b{display:inline-block;min-width:28%}
+.tool .limit{display:grid;gap:8px}
+.tool .limit .line{gap:8px;align-items:center}.tool .limit .line b{flex:1}
+.tool .limit .icon{font-size:17px;width:22px;height:22px;line-height:22px}
+.tool .limit b{font-size:15px;letter-spacing:-.25px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tool .limit.fits b,.tool .limit.exact b{color:#1c459c}
+.card.tool .limit label{display:flex;gap:7px;font-size:12px;color:var(--muted);flex:none}
+.card.tool .limit label>span:last-child{gap:2px;color:#182139;font-weight:550}
+.card.tool .limit label input{width:66px;flex:none;padding:3px 5px;font-size:13px;border-radius:7px}
+.tool .meter{display:flex;height:8px;border-radius:4px;background:#e3e9f5;overflow:hidden}
+.tool .meter i,.tool .meter u{display:block;height:100%;transition:width .22s cubic-bezier(.3,0,.2,1)}
+.tool .meter i{background:var(--accent)}
+.tool .meter u{background:repeating-linear-gradient(135deg,#182139 0 4px,#4a5674 4px 7px);text-decoration:none}
+.tool .limit small{text-wrap:balance}.tool .limit time{white-space:nowrap}
+.tool .limit>button{color:var(--accent);box-shadow:inset 0 0 0 1px #c6d6fa;background:#fff;padding:8px 10px}
+.tool .saverow{display:flex;align-items:center;gap:12px}
+.tool .saverow .primary{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.card.tool .saverow .dest{position:relative;display:block;flex:none;color:var(--accent);font-size:13px;font-weight:550;cursor:pointer;padding:6px 2px}
+.tool .dest select{position:absolute;inset:0;width:100%;max-width:none;opacity:0;cursor:pointer}
+.tool .dest:focus-within{outline:2px solid #6689f0;outline-offset:1px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){.tool .meter i,.tool .meter u{transition:none}}
+/* The call, not the overlay, is key. Give the slider a visible thumb even in an inactive panel. */
+.card.tool input[type=range]{appearance:none;height:20px;background:transparent;cursor:pointer}
+.card.tool input[type=range]::-webkit-slider-runnable-track{height:5px;background:#c4d2ef;border-radius:5px}
+.card.tool input[type=range]::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-6.5px;background:var(--accent);border:2px solid white;box-shadow:0 1px 4px #193e8d66;border-radius:50%}
+.tool .limit .line{flex-wrap:wrap}
+.tool .limit .line b{flex:1 0 max-content;max-width:100%;white-space:normal}
+.tool .limit .line label{margin-left:auto}

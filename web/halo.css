@@ -1,0 +1,28 @@
+.halorow{display:grid;gap:4px}
+.halorow .line{min-height:28px}
+.halostate{display:flex;align-items:center;gap:7px;min-width:0}
+.halostate b{font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.halostate i{width:7px;height:7px;flex:none;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #d9e4ff}
+.haloacts{display:flex;gap:14px;flex:none}
+.haloed .drag .face{display:none}
+.haloed .drag{width:18px;height:30px}
+.haloed .drag:before{content:'';width:8px;height:14px;background:radial-gradient(circle,#9aa7c2 1.1px,transparent 1.4px) 0 0/4px 5px}
+.attached .handle{display:block;width:12px;height:16px;background:radial-gradient(circle,#748198 1px,transparent 1.3px) 0 0/4px 5px}
+.dock.attached .drag{width:15px}
+.dock.narrow .bar{flex-wrap:wrap;justify-content:flex-end;gap:4px}
+.narrow .chips{flex:0 0 100%;flex-direction:column;max-height:260px;overflow:auto}
+.narrow .chip{flex:none}
+.narrow .sheet .cols{grid-template-columns:1fr;gap:6px}
+.narrow .sheet form{flex-wrap:wrap}
+.narrow .kinds{flex-basis:100%}
+.narrow .logline .quiet{white-space:normal;text-wrap:balance}
+.narrow .logline span:not(.quiet){white-space:normal}
+.halorow small,.answer .asked,.answer blockquote{text-wrap:balance}
+main:has(>.setup){gap:9px;max-height:min(678px,var(--room,678px))}
+.setup .item{min-height:34px}
+.setup .settings label{min-height:31px}
+.setup p{text-wrap:balance}
+@media(prefers-reduced-motion:no-preference){
+ .attached.narrow .chips{animation:rise .32s cubic-bezier(.2,.8,.2,1) both}
+ .attached:not(.narrow) .chips{animation:settle .32s cubic-bezier(.2,.8,.2,1) both}
+}

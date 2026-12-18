@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Snowball</string>
+<key>CFBundleIdentifier</key><string>studio.snowball.meeting.preview</string>
+<key>CFBundleIconFile</key><string>Snowball.icns</string>
+<key>CFBundleName</key><string>Snowball</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>0.7</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>LSUIElement</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Transcribe your side of the call on this Mac when you choose microphone input.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Transcribe the audio of your selected call app locally.</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Read upcoming meeting titles and notes to suggest agendas. Snowball does not edit your calendar.</string>
+</dict></plist>

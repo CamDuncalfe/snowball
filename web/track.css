@@ -1,0 +1,34 @@
+.live .track{padding:7px 10px 9px 8px;border:1px solid #c4ccde;border-radius:22px;background:linear-gradient(132deg,#fff,#f5f8ff);box-shadow:0 5px 17px #0b1e4626,0 1px 3px #0b1e461a;flex:none}
+.track .pill{border:none;background:none;box-shadow:none;padding:0;gap:7px}
+.track .open span{color:var(--muted);font-weight:500}
+.track .toggle{display:grid;place-items:center;background:var(--sub)}
+.toggle svg{transition:transform .22s ease}
+.toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.rail{height:5px;border-radius:9px;background:#dce5fb;overflow:hidden}
+.rail i{display:block;background:var(--accent);height:100%;border-radius:9px;transition:width 1s linear}
+.track>.rail{margin:6px 6px 1px 8px;height:3px}
+.tracklist{margin:6px 0 0 2px;border-top:1px solid #dae2ef;padding-top:5px;max-height:clamp(115px,calc(var(--room,650px) * .33),284px);overflow:auto;animation:land .21s ease-out}
+.trackrow{display:flex;align-items:center;gap:6px;min-height:34px;padding:3px 6px 3px 0}
+.trackrow .check{flex:none;width:16px;height:16px;font-size:11px}
+.trackrow .topic{font-weight:500;flex:1;overflow:hidden;text-align:left;text-overflow:ellipsis;background:transparent;padding:5px 0}
+.trackrow.done .topic{color:var(--muted)}
+.trackrow.current{background:#e9f0ff;border-radius:12px;padding-top:5px;padding-bottom:10px;margin:3px 0;align-items:flex-start}
+.trackrow .check{margin:0 3px 0 6px}
+.trackrow.current .check{margin-top:6px}
+.trackrow>div{flex:1;min-width:0}
+.trackrow .line{gap:4px;margin:0 3px 4px 0}
+.trackrow.current .topic{font-weight:650}
+.trackrow small{font-variant-numeric:tabular-nums;color:#194dbf;font-weight:560;white-space:nowrap;font-size:12px}
+.trackrow .rail{margin-right:3px}
+main.live:has(.track){max-height:var(--room,650px)}
+.track~.card,.track~.saved{min-height:0;overflow:auto;flex-shrink:1}
+.track~.notice{flex:none}
+@media(prefers-reduced-motion:reduce){.rail i,.toggle svg,.tracklist{transition:none;animation:none}}
+.track .open span{display:inline-flex;align-items:center;gap:5px}
+.track .open small:empty{display:none}
+.trackrow .check{position:relative}
+.trackrow .check:before{content:'';position:absolute;inset:-7px -6px}
+.trackrow .line{gap:8px}
+.trackrow:not(.current) .line{margin-bottom:0}
+.trackrow .topic:hover{color:var(--accent)}
+.trackrow.current .topic{color:var(--accent)}
