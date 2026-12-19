@@ -1,0 +1,42 @@
+Snowball 0.7 · Mac beta
+Apple silicon · macOS 26 · English (US)
+The app is signed locally, not notarized. macOS may block a downloaded build. If macOS blocks it, try the browser demo instead.
+The beta uses a separate local library. It does not import or modify meetings from earlier test builds.
+
+First run
+Move Snowball.app into Applications before connecting an agent. Open it, then click the snowball in the menu bar. Option + Shift + S shows or hides controls. Hiding does not stop recording. Hide the panel before sharing your screen.
+
+Try a private meeting without recording
+Leave both inputs off. Paste “Launch date” and “Design handoff” on separate lines. Start, open the agenda, type “Should we launch on Tuesday or Thursday?” and press Return. Choose Thursday. Add “I’ll send the wireframes by Friday.” End the meeting. In Library, check the recap, transcript, draft and next steps. Plan next call brings forward unfinished promises for this project. Give each project a distinctive title. The generic Quick meeting never carries over tasks.
+
+Before real calls
+Open Capture & automation → Check mic, calendar and screen access. Allow the requested permissions in macOS, then reopen Snowball. Automatic recording requires all three. Test with a consenting partner before relying on this build. “Check” indicates an input hasn't started. A missing input, interrupted stream, or empty transcript pauses automatic handoff. Review the meeting before sharing it manually.
+Keep a backup recorder until you verify your setup. Get everyone’s consent. Choose Microphone and a dedicated call app. All audible tabs in that app may be transcribed. Wear headphones. Check for both You and Call in Transcript. Call combines remote speakers. A blue status dot means the session is running, not proof that both sides are audible. A lost stream can leave gaps. Snowball saves the transcript, not an audio file, in the default mode.
+
+Calendar reads Apple Calendar, including Google calendars synced there. Use Prompt when a call starts for reminders. Auto-record is a separate experimental opt-in for dedicated Zoom or Teams: it requires a matching scheduled URL, an active input process and Calendar access. Only turn it on when you have prior consent. It can miss meetings or trigger in a lobby. It skips ambiguous matches, declined events, titles containing “private” and notes containing “do not record”. After 50 seconds without the app using the mic it stops, including if muting releases the device. End manually if the app keeps the mic active. Browsers, including Google Meet, require manual start and stop. Check the app’s audio permissions first.
+
+Visuals
+Capture & automation → Highlights or Full recording → choose one window. A window includes tab changes, messages and people shown inside it. You can select a presentation instead of the call. Highlights save changed frames with local OCR. Mark screen requests the next complete frame. The nearby transcript is an approximation. Full recording adds a local MP4. Enable mic for your own voice and select the same app as the window for remote sound. Verify actual playback before relying on it. Click a transcript timestamp or Play here to seek. No automatic screen recording.
+
+What is saved
+Under ~/Library/Application Support/Snowball Preview, notes and JPEGs use AES-GCM and a device-only Keychain key. Back up your notes before changing Macs or removing Keychain entries. MP4 recordings and agent copies are ordinary files in private folders, not encrypted by Snowball. Use FileVault. Delete removes the meeting, its movie, images and local handoff. Retention applies when the library refreshes. Deleting local files cannot recall external copies. Import notes accepts Markdown and plain text, including extracted Notion exports. The file date is used as the meeting date.
+
+Agents
+Nothing is shared by default. See AGENTS.txt for the included connector. A draft is not an email. Mark reviewed never sends anything.
+
+Interactive cards
+Check the engine in the open agenda. Apple AI needs Apple Intelligence ready on this Mac. Basic handles the original rule-based suggestions, not generated tools. In a manual meeting, enter “What would it cost if we added another 40 hours at $150 an hour?” in the agenda note field and press Return. Try moving the slider. Check the inputs and formula before you save. Undo is available briefly. A suggestion is not a confirmed quote, booking or message. No card may appear if the model is uncertain, unavailable or returns an unsupported combination.
+The calendar control checks your calendars only, for 30-minute openings on weekdays next week, 9 to 5 local time. It cannot verify other attendees’ availability. The visual picker needs two captured highlights from this meeting. It shows the last two, which may include similar frames.
+
+Checked against the budget
+When someone states a budget during the call, for example “we have $3,000 left in the budget”, a later cost card will check its total against that figure. The card shows the sentence it took the figure from, who said it and when. Correct the figure in the card if the transcript got it wrong, or remove the check with the × beside it. If the total is over, Fit the budget sets the largest whole number that fits. The save button names the agenda section the result will go to, and Change picks another. A saved result appears in the recap with its section, and in Library under Worked out on the call. Check every figure before you save. A suggestion is not a confirmed quote.
+
+Call window halo
+In setup or the open agenda, click Choose window, then click your call window. Esc cancels. A soft glow will follow that window and Snowball will sit on its top edge. Click Snowball to show or hide the panel. Hover over it for Side by side and Release. The halo reads where the window is, never what is in it, and it doesn't record. A browser is followed as a whole window, so anything in that window sits under the panel, not just the meeting tab. Side by side shrinks only the chosen window and Restore window puts it back. To resize another app's window, macOS will need Accessibility access for Snowball. Without it, Snowball will sit beside the window when there is room.
+Guided calls
+In Setup, choose a call type or keep a custom agenda. Edit opens the call type as plain text: a bare line is a section, "- " is a prompt for you, "[ ] " is something to find out and "@ " looks in your mail folder and past meetings. Save it to reuse it, or use it once. During the call the agenda sits along the bottom of the screen. Click a section to jump to it in any order, click the current one to show or hide its prompts, and click the line above the sections to open that section's notes, decisions and next steps. Ticks come from what was said and can be wrong, so change any of them by hand.
+Answers from mail is off until you choose a folder of exported .eml files in Capture & automation. Snowball reads exported messages on this Mac for questions and @ prompts. Give the call a project title to narrow the search. Quick meeting without attendees searches the selected folder and saved calls. An answer is always a quoted passage with its sender and date, or "No match". To try it without audio, open the ⋯ menu on the agenda and type a question ending in a question mark.
+
+Quiet calls
+During a call Snowball shows a small pill under the call with the current section and the time left, and at most one small card at a time. A promise you make, such as “I’ll send you an outline proposal”, is saved as a next step when you say it, and the card offers Undo. When the other side asks about a price or timing you already gave, the card shows your figure, and a click shows the sentence it came from. An offer such as equity or a retainer shows a short heading and two buttons, and saying your answer out loud settles it. Click the pill to open the full agenda and guide, and the arrow to fold them away. The ⋯ opens the meeting controls. For the full guide on every call, turn on Full guide during calls in Capture & automation.
+When you end the meeting, the first screen is the next step with two buttons, for example Open the outline and Copy it, or Open Slack and Copy a welcome note. Snowball never sends anything or invites anyone. Also promised, Waiting on them and Why open underneath, and Recap and transcript opens the library. The rules read English and can miss or misread a promise or a figure, so check the next step before you act on it.

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Snowball · Stay in the call</title>
+<meta name="description" content="Snowball sits on your call and shows one small thing at a time. When the call ends, the next step is ready.">
+<meta name="theme-color" content="#0b1536">
+<meta property="og:title" content="Snowball · Stay in the call">
+<meta property="og:description" content="Try a call in your browser. Change a project estimate together and open the proposal you promised.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Snowball">
+<meta property="og:url" content="https://camduncalfe.github.io/snowball/">
+<meta property="og:image" content="https://camduncalfe.github.io/snowball/media/share.jpg">
+<link rel="apple-touch-icon" href="./media/touch.png">
+<link rel="alternate icon" href="./media/favicon.ico">
+<link rel="icon" href="./media/icon-64.png">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<header class="top">
+ <a class="brand" href="#" aria-label="Snowball"><img src="./media/snowball-160.webp" alt="" width="34" height="34"><span>Snowball</span></a>
+ <nav><a href="#try">Try it</a><a href="#film">Film</a><a class="pill" href="#download">Download</a></nav>
+</header>
+
+<main><section class="hero">
+ <div class="wrap">
+  <div class="say">
+   <p class="eyebrow">For Mac · Beta 0.7</p>
+   <h1>Stay in the call. Leave with the next step.</h1>
+   <p class="lede">Snowball sits on your call window. Ask how long a project will take and a slider lets you try a smaller scope. Promise a proposal and the outline is ready when you hang up.</p>
+   <div class="cta"><a class="btn primary" href="#try">Try a call here</a><a class="btn" href="./Snowball.zip" download>Download for Mac</a></div>
+   <p class="fine">Transcription runs on your Mac. No account needed.</p>
+  </div>
+  <div class="ball"><img src="./media/snowball-720.webp" alt="Snowball, a small snowball with two dark blue eyes" width="720" height="720"></div>
+ </div>
+</section>
+
+<section id="try" class="try">
+ <div class="wrap">
+  <p class="eyebrow">No install</p>
+  <h2>Try a call in your browser.</h2>
+  <p class="lede">Dana needs six screens. Try five with the slider, then save the estimate. You can also replay the conversation or jump to a question.</p>
+  <div class="chips" role="group" aria-label="Play a moment">
+   <button class="chip" data-play="tool" aria-pressed="false">Try the slider</button>
+   <button class="chip" data-play="call" aria-pressed="false">Play the call</button>
+   <button class="chip" data-play="fact" aria-pressed="false">Timeline</button>
+   <button class="chip" data-play="mail" aria-pressed="false">Mail</button>
+   <button class="chip" data-play="decide" aria-pressed="false">Decision</button>
+   <button class="chip" data-play="step" aria-pressed="false">Promise</button>
+   <button class="chip" data-play="next" aria-pressed="false">After the call</button>
+   </div>
+  <div class="stagebox">
+   <div id="stage" class="stage"></div>
+   <p id="note" class="note" role="status"></p>
+  </div>
+  <p id="caption" class="caption" aria-live="polite"></p>
+  <p id="hint" class="hint">Tap a card to try it.</p>
+  <p class="fine">These are the Mac app’s own cards. The demo replays a sample transcript and a saved model response. OpenUI renders the controls here, and the math runs as you drag. The demo never uses your microphone.</p>
+ </div>
+</section>
+
+<section id="film" class="film">
+ <div class="wrap">
+  <p class="eyebrow">Watch the demo</p>
+  <h2>A whole call, start to finish.</h2>
+  <div class="player">
+   <video controls playsinline preload="none" aria-label="Snowball demo with dialogue captions" poster="./media/poster.jpg" src="./media/snowball-demo.mp4"></video>
+  </div>
+  <p class="fine filmnote">This staged call pairs synthetic voices with captures of Snowball’s interface. It replays a model response for the estimate. <a href="./media/snowball-demo.mp4" download>Download the film</a></p>
+ </div>
+</section>
+
+<section class="features">
+ <div class="wrap">
+  <p class="eyebrow">One thing at a time</p>
+  <h2>What Snowball picks up.</h2>
+  <div class="grid six">
+   <article><h3>It checks what was said</h3><p>Ask about timing again and Snowball shows the answer you gave earlier. Tap it to see the exact words and timestamp.</p><button class="more" data-play="fact">Show me</button></article>
+   <article><h3>You can answer aloud</h3><p>An offer or a choice appears as a short heading and two buttons. Answer out loud and the card ticks itself.</p><button class="more" data-play="decide">Show me</button></article>
+   <article><h3>It saves your promises</h3><p>Offer to send a proposal and Snowball adds it to your next steps. You can undo it right on the call.</p><button class="more" data-play="step">Show me</button></article>
+   <article><h3>You can try another number</h3><p>Ask how long six screens will take. Change the number of screens or the time per screen and watch the total update.</p><button class="more" data-play="tool">Show me</button></article>
+   <article><h3>It ends on the next step</h3><p>Open the outline you promised or copy it into a message. The recap and transcript are a click away.</p><button class="more" data-play="next">Show me</button></article>
+   <article><h3>Answers from your mail</h3><p>Choose a folder of exported mail. When a question matches a message, you can read the passage and check who sent it and when.</p><button class="more" data-play="mail">Show me</button></article>
+  </div>
+  <h2 class="second">Around the call</h2>
+  <div class="grid three quiet">
+   <article><h3>Rests on the call window</h3><p>Point at one window and Snowball follows it as it moves. It reads the window’s position, never its contents.</p></article>
+   <article><h3>An agenda that follows the talk</h3><p>A pill shows the current section and the time left. It moves on when the conversation does.</p></article>
+   <article><h3>Keep the panel off screen</h3><p>Press Option + Shift + S to hide Snowball before sharing your screen. Hiding the panel doesn’t stop recording.</p></article>
+   <article><h3>A library on your Mac</h3><p>Find a transcript, reopen a decision or carry unfinished work into the next call. Snowball encrypts notes and stills on your Mac.</p></article>
+   <article><h3>Hands off to your agent</h3><p>With the optional MCP connector, you can share a meeting with your agent. Snowball doesn’t encrypt the exported copy.</p></article>
+   <article><h3>Private by default</h3><p>Get consent before recording. In Capture &amp; automation, you can save highlights or record a window. Video files aren’t encrypted by Snowball.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="download" class="download">
+ <div class="wrap">
+  <img src="./media/snowball-720.webp" alt="" width="200" height="200">
+  <h2>Try it on your next call.</h2>
+  <div class="cta"><a class="btn primary" href="./Snowball.zip" download>Download Snowball for Mac</a><a class="btn" href="./Quickstart.txt">Quickstart</a></div>
+  <ul class="needs"><li>Apple silicon · macOS 26 · English (US)</li><li>Turn on Apple Intelligence for generated tools.</li>
+  <li>Beta 0.7 is signed locally and isn’t notarized. Move Snowball to Applications and open it. If macOS blocks it, use the browser demo or, if you trust the download, go to System Settings → Privacy &amp; Security → Open Anyway.</li></ul>
+ </div>
+</section>
+</main><footer class="foot"><div class="wrap"><span>Snowball</span><span>Powered by OpenUI</span></div></footer>
+<script type="module" src="./site.js"></script>
+</body>
+</html>
