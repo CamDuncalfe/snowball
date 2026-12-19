@@ -102,7 +102,6 @@ h1{letter-spacing:-.04em;line-height:1}
  .chips{margin-bottom:18px}.top nav a[href="#film"]{display:block}.top nav{gap:14px}
  .more{min-height:44px}.stage.tall .slot.main{top:32px}
 }
-@media(max-width:350px){.top nav a[href="#film"]{display:none}}
 @media(min-width:821px) and (max-width:1100px){.hero .cta .btn{padding-inline:16px;font-size:15px}}
 @media(prefers-reduced-motion:no-preference){
  .hero .say>*{animation:rise .58s var(--ease) backwards}
@@ -122,3 +121,9 @@ h1{letter-spacing:-.04em;line-height:1}
  .stagebox{margin-right:auto}
 }
 @media(max-width:420px){.chip{font-size:14px}.top nav{font-size:14px}.brand{font-size:19px;gap:6px}}
+@media(max-width:440px){
+ .top nav{gap:10px}
+ .top .pill{padding:12px}
+}
+@media(max-width:389px){.top nav a[href="#film"]{display:none}}
+@media(max-width:350px){.top .pill{padding-inline:9px}}
