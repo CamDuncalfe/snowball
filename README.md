@@ -1,5 +1,7 @@
 # Snowball for Mac
 
+[Watch the film](https://youtu.be/hZqQzHuvVH8) · [Try Snowball](https://camduncalfe.github.io/snowball/) · [Vote for Snowball](https://www.burnthechat.com/leaderboard/?project=1313a5b6-ba58-4721-bed7-4d263c97eaab)
+
 Stay in the call. Leave with the next step.
 
 Snowball attaches to a call window. Ask how long a design will take and you can change the scope together with a slider. Promise an outline and Snowball opens it for review after the call.
